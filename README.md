@@ -48,6 +48,6 @@ All labs in this repository are open for students, self-learners, and university
 ## Author & Faculty Credit
 
 - **Ashish Revar**, Assistant Professor (SITAICS, Rashtriya Raksha University) and Founder of EpochZero
-- GitHub: [https://github.com/ashishrevar](https://github.com/ashishrevar) | Web: [https://professorapt.com](https://professorapt.com)
+- GitHub: [https://github.com/ashishrevar](https://github.com/ashishrevar) | About: [https://learn.epochzero.net/about](https://learn.epochzero.net/about)
 
 If this lab helped your learning or teaching, please **Star** this repository and share it with your class!
